@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "whatsappNumber": "8801613518257"
+  },
+  "customers": [],
+  "inquiries": [],
+  "products": [
+    {
+      "id": 101,
+      "category": "General Health",
+      "title": "Omron Hem-7140T1 Digital Blood Pressure Monitor",
+      "details": "Accurate digital BP monitor with Bluetooth connectivity.",
+      "price": 4680,
+      "originalPrice": 4800,
+      "discount": 3,
+      "stock": 15,
+      "weight": "340g",
+      "madeIn": "Japan",
+      "link": "#",
+      "isBestSelling": true,
+      "image": ""
+    }
+  ],
+  "slides": [
+    {
+      "id": 1,
+      "title": "STETHOSCOPE",
+      "subtitle": "Buy High-Quality Stethoscope from INSAF HEALTH CARE",
+      "buttonText": "SHOP NOW",
+      "image": "",
+      "link": "#"
+    }
+  ],
+  "orders": []
+}
